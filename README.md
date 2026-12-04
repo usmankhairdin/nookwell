@@ -6,6 +6,10 @@ A responsive real estate landing page built with editable HTML, CSS and vanilla 
 
 [![Nookwell real estate website preview](preview.webp)](https://store.usmankhairdin.com/nookwell/)
 
+## Need the complete site?
+
+[Fieldwork Homes](https://store.usmankhairdin.com/templates/fieldwork-homes/?utm_source=github&utm_medium=referral&utm_campaign=nookwell_upsell) is a six-page real estate website from the same store, with property detail pages and home filters. [Live demo](https://store.usmankhairdin.com/fieldwork-homes/?utm_source=github&utm_medium=referral&utm_campaign=nookwell_upsell).
+
 ## Practical guide
 
 [Customize a real estate website with HTML, CSS and JavaScript](guides/customize-a-real-estate-website.md) — a walkthrough of the actual files, content edits, launch checks and relevant template options.
